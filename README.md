@@ -40,8 +40,6 @@ A beautiful, feature-rich weather dashboard powered by **Open-Meteo API** — no
 
 👉 **[View Live Site](https://AmirhoseinFiroozi1389.github.io/weatherhub)**
 
-*(Replace `YOUR_USERNAME` with your actual GitHub username)*
-
 ## 🛠️ APIs Used
 
 - **[Open-Meteo](https://open-meteo.com)** — Weather, Air Quality, Historical Data
